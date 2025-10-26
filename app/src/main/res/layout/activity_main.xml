@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textViewSalida"
+        android:layout_width="349dp"
+        android:layout_height="127dp"
+        app:layout_constraintEnd_toEndOf="@+id/switchSeguroMedico"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="@+id/switchSeguroMedico"
+        app:layout_constraintTop_toBottomOf="@+id/switchSeguroMedico" />
+
+    <EditText
+        android:id="@+id/editTextNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Nombre"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editTextApellidos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Apellidos"
+        app:layout_constraintEnd_toEndOf="@+id/editTextNombre"
+        app:layout_constraintStart_toStartOf="@+id/editTextNombre"
+        app:layout_constraintTop_toBottomOf="@+id/editTextNombre" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupPosiciones"
+        android:layout_width="316dp"
+        android:layout_height="205dp"
+        app:layout_constraintEnd_toEndOf="@+id/seekBarEdad"
+        app:layout_constraintStart_toStartOf="@+id/seekBarEdad"
+        app:layout_constraintTop_toBottomOf="@+id/textViewValor">
+
+        <RadioButton
+            android:id="@+id/radioButtonDelantero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delantero" />
+
+        <RadioButton
+            android:id="@+id/radioButtonCentrocampista"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Centrocampista" />
+
+        <RadioButton
+            android:id="@+id/radioButtonDefensa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Defensa" />
+
+        <RadioButton
+            android:id="@+id/radioButtonPortero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Portero" />
+    </RadioGroup>
+
+    <Switch
+        android:id="@+id/switchSeguroMedico"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Paga Seguro médico"
+        app:layout_constraintEnd_toEndOf="@+id/radioGroupPosiciones"
+        app:layout_constraintStart_toStartOf="@+id/radioGroupPosiciones"
+        app:layout_constraintTop_toBottomOf="@+id/radioGroupPosiciones" />
+
+    <SeekBar
+        android:id="@+id/seekBarEdad"
+        android:layout_width="244dp"
+        android:layout_height="33dp"
+        android:max="18"
+        app:layout_constraintEnd_toEndOf="@+id/textView"
+        app:layout_constraintStart_toStartOf="@+id/textView"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <TextView
+        android:id="@+id/textViewValor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="@+id/seekBarEdad"
+        app:layout_constraintStart_toStartOf="@+id/seekBarEdad"
+        app:layout_constraintTop_toBottomOf="@+id/seekBarEdad" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Introduce tu Edad"
+        app:layout_constraintEnd_toEndOf="@+id/editTextApellidos"
+        app:layout_constraintStart_toStartOf="@+id/editTextApellidos"
+        app:layout_constraintTop_toBottomOf="@+id/editTextApellidos" />
+
+    <Button
+        android:id="@+id/buttonEnviar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enviar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/textViewSalida"
+        app:layout_constraintStart_toStartOf="@+id/textViewSalida"
+        app:layout_constraintTop_toBottomOf="@+id/textViewSalida" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
